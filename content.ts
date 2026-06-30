@@ -113,12 +113,19 @@ export const content = {
   },
 
   education: [
-    {
-      degree: "MBA — Finance & Marketing",
-      school: "Vidyavardhaka College of Engineering, Mysuru",
-      period: "2024 — 2026",
-    },
-  ],
+  {
+    degree: "MBA — Finance & Marketing",
+    school: "Vidyavardhaka College of Engineering, Mysuru",
+    period: "2024 — 2026",
+    score: "CGPA 6.87",
+  },
+  {
+    degree: "B.Com",
+    school: "University of Mysore",
+    period: "2021 — 2024",
+    score: "CGPA 7.71",
+  },
+],
 
   testimonials: [
     {

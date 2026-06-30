@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #0d1410;
+  --surface: #141d17;
+  --surface-2: #1b261f;
+  --line: #2a352d;
+  --ink: #f3f0e6;
+  --muted: #92a294;
+  --gold: #e2b15a;
+  --gold-soft: #e2b15a33;
+  --moss: #5c7a63;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-gold: var(--gold);
+  --color-moss: var(--moss);
+  --font-display: var(--font-fraunces);
+  --font-body: var(--font-plex-sans);
+  --font-mono: var(--font-plex-mono);
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-plex-sans), sans-serif;
+}
+
+.ledger-rule {
+  position: relative;
+  height: 1px;
+  background: var(--line);
+}
+.ledger-rule::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: -3px;
+  width: 6px;
+  height: 7px;
+  border-left: 1px solid var(--line);
+}
+.ledger-rule::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: -3px;
+  width: 6px;
+  height: 7px;
+  border-right: 1px solid var(--line);
+}
+
+::selection {
+  background: var(--gold);
+  color: var(--bg);
+}
+
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
